@@ -1,0 +1,40 @@
+.contain{
+    box-shadow: 0.3px, 0.2px, 3px;
+}
+
+.contain-body{
+    border-top: solid 1px;
+}
+
+.contain-body .inp-name input{
+    border: solid 1px;
+    border-radius: 3px;
+    width: 180px;
+    height: 38px;
+}
+
+.doblower select{
+    border: solid 1px;
+    border-radius: 3px;
+    height: 34px;
+    width: 123px;
+}
+
+.genderlower button{
+    border: solid 1px;
+    border-radius: 3px;
+    height: 34px;
+    width: 175px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.info input{
+    border: solid 1px;
+    border-radius: 3px;
+    width: 369px;
+    height: 40px;
+    margin-left: 1.25rem;
+    margin-right: 1.25rem;
+}

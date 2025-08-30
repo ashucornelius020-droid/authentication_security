@@ -1,0 +1,170 @@
+header{
+
+}
+
+:root{
+    --primary_color: rgb(5, 89, 199);
+}
+.icons{
+    height: 38px;
+    width: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: .5s ease all;
+}
+
+.logo_dash{
+    height: 40px;
+    width: 40px;
+
+}
+.logo_dash img{
+    object-fit: contain;
+}
+
+.notifications i {
+    font-size: 20px;
+}
+
+.icons .badge{
+    height: 20px;
+    width: 20px;
+    top: -4px;
+    right: -4px;
+    
+}
+
+.icons_xl{
+    width: 120px;
+    height: 44px;
+   cursor: pointer;
+   
+}
+
+.icons_xl i {
+    font-size: 24px;
+}
+
+.active_tab{
+    color: var(--primary_color);
+    
+}
+
+.active_tab::after{
+ bottom: -5px;
+ height: 3.5px;
+ border-radius: 20px;
+ left: 0;
+ right: 0;
+ position: absolute;
+ background-color: var(--primary_color);
+ content: '';
+}
+
+.el_1{
+    width: 300px;
+   
+    height: 300px;
+}
+
+.pg_1 .el_1 .controls{
+    height: 50px;
+    width: 100%;
+}
+
+.el_1 .message{
+    display: flex;
+    font-size: 20px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 120px;
+}
+
+.icon_im{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+
+ .css-img{
+    height: 100%;
+    width: 100%;
+}
+
+.caption_text{
+    font-size: 14px !important;
+}
+
+.story{
+    width: 500px;
+
+}
+.story .avatar_story{
+    height: 38px;
+    width: 38px;
+    min-width: 38px;
+   
+}
+.story_input{
+    height: 40px;
+    width: 100%;
+}
+.story .story_line{
+
+}
+
+.story_control{
+    height: 35px;
+    gap: 3px;
+    border-radius: 5px;
+     flex: .333;
+}
+.story_control i {
+    font-size: 22px;
+}
+
+.story_control .caption{
+    /* font-size: 18px; */
+}
+
+.icon_add{
+    height: 35px;
+    width: 35px
+}
+
+.timeline_inner{
+    line-height: 1.4;
+}
+
+.post button{
+    font-size: 13px !important;
+}
+
+.post .icon_bug{
+   height: 35px;
+    width: 35px;
+}
+.option{
+    height: 45px;
+    
+}
+.option .icon{
+   height: 33px;
+   width: 33px;
+ 
+
+}
+.option .icon i{
+   font-size: 17px !important;
+ 
+
+}
+.logout_option_menu{
+    width: 350px;
+    top: 40px;
+    right: 10px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.5);
+}
